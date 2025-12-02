@@ -11,7 +11,7 @@
 
 "use strict";
 
-var CODEC_VERSION = "0.0.1";
+var CODEC_VERSION = "0.0.2";
 var MIN_LEN = { 1: 4, 2: 19, 3: 12, 4: 41, 5: 4, 7: 19, 17: 3 };
 var INVALID_AXIS_MASKS = { 3: true, 5: true, 6: true };
 
@@ -146,7 +146,7 @@ function decodeOverallCommon(b, packetType, res) {
     if (!alarms.AccAxis1) { data.Overall.Acceleration_milli_g_rms[0] = null; data.vibration_rms_acc_x_mg = null; }
     if (!alarms.AccAxis2) { data.Overall.Acceleration_milli_g_rms[1] = null; data.vibration_rms_acc_y_mg = null; }
     if (!alarms.AccAxis3) { data.Overall.Acceleration_milli_g_rms[2] = null; data.vibration_rms_acc_z_mg = null; }
-    if (!alar1024) { data.Overall.Velocity_milli_ips_rms[0] = null; data.vibration_rms_vel_x_mips = null; }
+    if (!alarms.VelAxis1) { data.Overall.Velocity_milli_ips_rms[0] = null; data.vibration_rms_vel_x_mips = null; }
     if (!alarms.VelAxis2) { data.Overall.Velocity_milli_ips_rms[1] = null; data.vibration_rms_vel_y_mips = null; }
     if (!alarms.VelAxis3) { data.Overall.Velocity_milli_ips_rms[2] = null; data.vibration_rms_vel_z_mips = null; }
   }
