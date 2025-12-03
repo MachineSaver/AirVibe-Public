@@ -11,11 +11,11 @@
 
 "use strict";
 
-var CODEC_VERSION = "0.0.2";
+var CODEC_VERSION = "0.0.3";
 var MIN_LEN = { 1: 4, 2: 19, 3: 12, 4: 41, 5: 4, 7: 19, 17: 3 };
 var INVALID_AXIS_MASKS = { 3: true, 5: true, 6: true };
 
-var PUSH_MODE_TXT = { 1: "Overall", 2: "TimeWaveform", 3: "Both" };
+var PUSH_MODE_TXT = { 1: "Overall Data Only", 2: "Time Waveform Data Only", 3: "Dual - Overall + Time Waveform" };
 var WINDOW_TXT    = { 0: "None", 1: "Hanning", 2: "Inverse Hanning", 3: "Hamming", 4: "Inverse Hamming" };
 var AXIS_LABELS   = { 1: "Axis 1", 2: "Axis 2", 4: "Axis 3", 7: "Axis 1,2,3" };
 
@@ -26,7 +26,7 @@ var HW_FILTER_TXT = {
  131: "Low-pass 593 Hz", 130: "Low-pass 1335 Hz", 129: "Low-pass 2670 Hz", 128: "Low-pass 6675 Hz"
 };
 
-var DL20_OP_TXT = { 0x01: "ACK_TWDU", 0x03: "ACK_TWIU" };
+var DL20_OP_TXT = { 0x01: "Time_Waveform_Data_Acknowledge", 0x03: "Time_Waveform_Info_Acknowledge" };
 var CMD22_TXT = {
   0x0001: "Request Current Time Waveform Information Uplink",
   0x0002: "Request Current Configuration Uplink",
